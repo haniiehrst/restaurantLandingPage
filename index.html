@@ -1,0 +1,385 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شمرون کباب-سفارش آنلاین-مجموعه</title>
+    <script src="./content/js/jquery-3.7.1.min.js"></script>
+    <script src="./content/js/bootstrap.js"></script>
+    <script src="./script.js"></script>
+    <link rel="stylesheet" href="./content/css/bootstrap.css">
+    <link rel="stylesheet" href="./content/css/reset.css">
+    <link rel="stylesheet" href="./content/css/font-awesome.css">
+    <link rel="stylesheet" href="shemroonKabab.css">
+</head> 
+<body>
+    <header class="container-fluid bg-white shadow-sm p-4">
+        <div class="container-fluid col-12 d-flex justify-content-between align-items-center">
+            <div class="col-md-4 justify-content-start">
+                <img src="./images/logo1.png" alt="شمرون کباب" height="30">
+            </div>
+            <div class="col-md-7 justify-content-end d-none d-md-block ">  
+                <nav>
+                <ul class="nav ">
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">صفحه اصلی</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">سفارش اینترنتی</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">درباره</a></li>
+                    <li class="nav-item"><a class="nav-link text-dark" href="#">تماس با ما</a></li>
+                </ul>
+               </nav>
+            </div>
+            <div class="col-md-1 d-flex justify-content-end">
+                <button class="btn btn-yellow text-light pr-4 pl-4">ورود</button>
+            </div>
+        </div>
+    </header>
+    <section class="hero-section text-white d-flex align-items-center position-relative">
+        <div class="container text-right ">
+            <div class="row">
+                <div class="col-md-12 hero-overlay text-center d-flex align-items-center">
+                    <h1>تجریش</h1>
+                    <p>آدرس: میدان تجریش، ضلع شمال شرقی</p>
+                    <button class="btn btn-light dropdown-btn">
+                        تغییر مجموعه
+                        <span class="arrow"><i class="fa fa-angle-down" aria-hidden="true"></i></span>
+                    </button>
+                    <div class="d-flex flex-lg-row order">    
+                        <span class="spinner-grow spinner-grow-sm text-success"></span>
+                        <span>سفارش می پذیریم</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <main>
+        <div class="container mt-4">
+           <div class="row">
+            <!-- دسته بندی و محصولات -->
+            <div class="col-lg-9 bg-white">
+                <!-- دسته بندی -->
+                <nav class="d-flex justify-content-around align-items-center bg-white p-3 rounded">
+                    <div class="menu-icons text-center">
+                        <img src="images/icon-beverage.png" alt="نوشیدنی"><br>
+                        <span>نوشیدنی</span>
+                    </div>
+                    <div class="menu-icons text-center">
+                        <img src="images/icon-salad.png" alt="پیش غذا"><br>
+                        <span>پیش غذا</span>
+                    </div>
+                    <div class="menu-icons text-center">
+                        <img src="images/icon-default.png" alt="منوی ترکیبی"><br>
+                        <span>منوی ترکیبی</span>
+                    </div>
+                    <div class="menu-icons text-center">
+                        <img src="images/icon-rice.png" alt="چلو"><br>
+                        <span>چلو</span>
+                    </div>
+                    <div class="menu-icons text-center">
+                        <img src="images/icon-kebab.png" alt="کباب"><br>
+                        <span>کباب</span>
+                    </div>
+                </nav>
+                <br>
+                <!-- سرچ باکس -->
+                <div class="col-12 search-box d-flex align-items-center mt-1  p-3 position-relative">
+                    <img  style="position: absolute; right: 20px; top: 50%; transform: translateY(-50%); width: 20px; cursor: pointer;" src="./images/Search.png">
+                   <input class="form-control ps-5" style="width: 350px; padding:6px 35px 6px 6px;border:1px solid rgb(139, 139, 139); border-radius: 3px;" type="text" placeholder="جستجوی سریع">
+                </div>
+                <br>
+                 <!-- محصولات -->
+                 <span style="font-family: Vazir-Bold;font-size: 20px; color: rgb(131, 131, 131);">کباب</span>
+                 <i class=" fa fa-share-alt " style="font-size: 18px;color: rgb(131, 131, 131);margin-right: 5px;" aria-hidden="true"></i>
+              <div class="row mt-3">
+                    <div class="col-12 col-sm-6 col-md-4 ">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/kababLoghmehGosfandi.jpg" alt="کباب لقمه گوسفندی">
+                            <h6>کباب لقمه گوسفندی شمرون</h6>
+                            <p>750,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start ">
+                            <img src="images/joojehKababFile.jpg" alt="جوجه کباب فیله شمیرون">
+                            <h6>جوجه کباب فیله شمرون</h6>
+                            <p>500,000 تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/joojehBaOstokhan.jpg" alt="جوجه کباب با استخوان">
+                            <h6>جوجه با استخوان شمرون</h6>
+                            <p>500,000 تومان</p>
+                            <button class="btn btn-outline-warning ">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/joojehKababRan.jpg" alt="جوجه کباب ران شمرون">
+                            <h6>جوجه کباب ران شمرون</h6>
+                            <p>500,000 تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/kababBareh.jpg" alt="کباب بره شمرون">
+                            <h6>کباب بره شمرون</h6>
+                            <p>1,140,000 تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/shishlik.jpg" alt="شیشلیک شمـرون">
+                            <h6>شیشلیک شمرون</h6>
+                            <p>1,140,000 تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/familyKabab.jpg" alt="میکس کباب خانواده">
+                            <h6>میکس کباب خانواده</h6>
+                            <p>3,800,000 تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/goojehEzafeh.jpg" alt="گوجه اضافه">
+                            <h6>گوجه اضافه</h6>
+                            <p>50,000 تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                </div>
+                <span style="font-family: Vazir-Bold;font-size: 20px; color: rgb(131, 131, 131);">چلو</span>
+                <i class=" fa fa-share-alt " style="font-size: 18px;color: rgb(131, 131, 131);margin-right: 5px;" aria-hidden="true"></i>
+                <div class="row mt-3">
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/choloKareh.jpg" alt=" چلوکره ">
+                            <h6>چلوکره</h6>
+                            <p>180,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                </div>
+                <span style="font-family: Vazir-Bold;font-size: 20px; color: rgb(131, 131, 131);">منوی ترکیبی</span>
+                <i class=" fa fa-share-alt " style="font-size: 18px;color: rgb(131, 131, 131); margin-right: 5px;" aria-hidden="true"></i>
+                <div class="row mt-3">
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/vaziri.jpg" alt=" کباب وزیری ">
+                            <h6>کباب وزیری</h6>
+                            <p>800,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/amiri.jpg" alt=" کباب امیری ">
+                            <h6>کباب امیری</h6>
+                            <p>1,810,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/darbari.jpg" alt=" کباب درباری ">
+                            <h6>کباب درباری</h6>
+                            <p>1,810,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/mozafari.jpg" alt=" کباب مظفری ">
+                            <h6>کباب مظفری</h6>
+                            <p>1,710,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/shahi.jpg" alt=" کباب شاهی ">
+                            <h6>کباب شاهی</h6>
+                            <p>2,770,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/salari.jpg" alt=" کباب سالاری ">
+                            <h6>کباب سالاری</h6>
+                            <p>800,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/soltani.jpg" alt=" کباب سلطانی ">
+                            <h6>کباب سلطانی</h6>
+                            <p>1,710,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/shekari.jpg" alt=" کباب شکاری ">
+                            <h6>کباب شکاری</h6>
+                            <p>800,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                </div>
+                <span style="font-family: Vazir-Bold;font-size: 20px; color: rgb(131, 131, 131);">پیش غذا </span>
+                <i class=" fa fa-share-alt " style="font-size: 18px;color: rgb(131, 131, 131); margin-right: 5px;" aria-hidden="true"></i>
+                <div class="row mt-3">
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/mastshivid.jpg" alt="ماست شیوید ">
+                            <h6> ماست شیوید</h6>
+                            <p>85,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/zeytoon.jpg" alt="زیتون">
+                            <h6>زیتون</h6>
+                            <p>170,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/booraniEsfenaj.jpg" alt="بورانی اسفناج">
+                            <h6>بورانی اسفناج</h6>
+                            <p>85,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/booraniBademjan.jpg" alt="بورانی بادمجان">
+                            <h6>بورانی بادمجان</h6>
+                            <p>85,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/mastKhiyar.jpg" alt="ماست خیار">
+                            <h6>ماست خیار</h6>
+                            <p>85,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/mastmoosir.jpg" alt="ماست موسیر">
+                            <h6> ماست موسیر</h6>
+                            <p>85,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                </div>
+                <span style="font-family: Vazir-Bold;font-size: 20px; color: rgb(131, 131, 131);">نوشیدنی</span>
+                <i class=" fa fa-share-alt " style="font-size: 18px;color: rgb(131, 131, 131);margin-right: 5px;" aria-hidden="true"></i>
+                <div class="row mt-3">
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/nooshabehGhooti.jpg" alt="نوشابه قوطی">
+                            <h6>نوشابه قوطی</h6>
+                            <p>34,850تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/dooghMahali.jpg" alt="دوغ محلی">
+                            <h6>دوغ محلی</h6>
+                            <p>40,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/water.jpg" alt="آب">
+                            <h6>آب معدنی</h6>
+                            <p>6,900تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <div class="food-item d-flex flex-column  align-items-start">
+                            <img src="images/heyday.jpg" alt="ماالشعیر قوطی هی دی ">
+                            <h6>ماالشعیر قوطی هی دی</h6>
+                            <p>39,000تومان</p>
+                            <button class="btn btn-outline-warning">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- سبد خرید -->
+            <div class="col-lg-3 card cart-card">
+                <div class="cart-header">
+                    <span>سبد خرید (1)</span>
+                    <span><i class="fas fa-trash-alt"></i></span>
+                </div>
+                <div class="cart-item">
+                    <div>
+                        <p>کباب لقمه گوسفندی شمـرون</p>
+                        <small>۷۵۰,۰۰۰ تومان</small>
+                    </div>
+                    <div class="quantity-box">
+                        <button>-</button>
+                        <span class="mx-2">1</span>
+                        <button>+</button>
+                    </div>
+                </div>
+                <div class="p-3">
+                    <div class="d-flex justify-content-between">
+                        <span>مالیات ۱۰٪</span>
+                        <span>۷۵,۰۰۰ تومان</span>
+                    </div>
+                    <div class="d-flex justify-content-between total-price font-weight-bold">
+                        <span>هزینه ی کل</span>
+                        <span>۸۲۵,۰۰۰ تومان</span>
+                    </div>
+                </div>
+                <p class="discount-text">کد تخفیف دارید؟</p>
+                <button class="btn btn-yellow orderBtn">تکمیل سفارش</button>
+            </div>
+           </div>
+        </div> 
+    </main>
+   <footer>
+    <div class="container-fluid footer">
+       <div class="row mt-4">
+        <div class="col-12 col-md-6">
+            <p style="font-size: 16px;margin: 5px;"><span>© حقوق مادی و معنوی متعلق به <a class="shemroonkababTxt" href="/">شمرون کباب</a>  است</span></p>
+        </div>
+        <div class="col-12 col-md-6">
+            <nav style="font-size: 20px;margin: 5px;">
+                <a href="https://facebook.com/shemroon.kabab"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+                <a href="https://instagram.com/shemroonkabab"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+            </nav>
+        </div>
+       </div>
+       <div class=" row mt-4">
+        <div class="col-12">
+            <p>طراحی و پیاده‌سازی توسط</p>
+            <a href="#"> <img style="margin: 0px 5px;vertical-align: middle;width: 16px;height: 16px;" src="./images/vendo-logo.png">
+            وندو</a>
+           
+        </div>
+       </div>
+       <div class="row mt-4"></div>
+    </div>
+   </footer>
+   <div id="dvContent"></div>
+</body>
+</html>
